@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the global potential of Peru's most distinctive products.">
+  <meta name="theme-color" content="#7d1324">
+  <title>Peru to the World — Evelin Rodríguez</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#explorer">Skip to explorer</a>
+  <header class="hero" id="home">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Peru to the World home"><span class="brand-mark">P</span><span>PERU <i>to the</i> WORLD</span></a>
+      <a class="nav-link" href="#explorer">Explore opportunities <span>↗</span></a>
+    </nav>
+    <div class="hero-grain"></div>
+    <div class="hero-content reveal">
+      <div class="eyebrow"><span></span> Global Week · 2026</div>
+      <h1>Peru<br><em>to the World</em></h1>
+      <p class="subtitle">Discover the global potential<br class="desktop-only"> of Peruvian products.</p>
+      <a class="primary-button" href="#explorer">Begin the journey <span>↓</span></a>
+    </div>
+    <div class="creator reveal">
+      <div class="creator-line"></div>
+      <p>Created by <strong>Evelin Rodríguez</strong><br><span>International Business Student · Lima, Peru</span></p>
+    </div>
+    <div class="scroll-cue" aria-hidden="true"><span></span> SCROLL TO DISCOVER</div>
+  </header>
+
+  <main>
+    <section class="intro section-pad">
+      <div class="section-kicker">Born in Peru · Ready for the world</div>
+      <div class="intro-grid">
+        <h2>Rooted in origin.<br><em>Made for opportunity.</em></h2>
+        <div>
+          <p>From the Andes to the Amazon and Pacific coast, Peru offers products shaped by exceptional biodiversity, ancestral knowledge and entrepreneurial ambition.</p>
+          <div class="stats">
+            <div><strong>3</strong><span>natural regions</span></div>
+            <div><strong>6</strong><span>signature exports</span></div>
+            <div><strong>5</strong><span>global markets</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="route" aria-label="Route from Lima to Taipei">
+      <div class="route-copy">
+        <span class="route-label">A bridge across the Pacific</span>
+        <div class="cities"><div><small>ORIGIN</small><strong>Lima <span>🇵🇪</span></strong></div><div class="flight-path"><span></span><b>✈</b><span></span></div><div><small>DESTINATION</small><strong>Taipei <span>🇹🇼</span></strong></div></div>
+        <p>One product. Two cultures. A world of possibilities.</p>
+      </div>
+    </section>
+
+    <section class="explorer section-pad" id="explorer">
+      <div class="section-kicker light">Interactive market explorer</div>
+      <div class="explorer-heading">
+        <h2>Find your next<br><em>global opportunity.</em></h2>
+        <p>Choose a Peruvian product and a target market. We’ll reveal a practical market-entry snapshot.</p>
+      </div>
+
+      <div class="selector-block">
+        <div class="step-title"><span>01</span><div><h3>Choose a product</h3><p>What will Peru share with the world?</p></div></div>
+        <div class="product-grid" id="products" role="radiogroup" aria-label="Choose a Peruvian product"></div>
+      </div>
+
+      <div class="selector-block market-block">
+        <div class="step-title"><span>02</span><div><h3>Choose a market</h3><p>Where will the journey take us?</p></div></div>
+        <div class="market-grid" id="markets" role="radiogroup" aria-label="Choose a target market"></div>
+      </div>
+
+      <button class="analyze-button" id="analyze" type="button">Reveal market potential <span>↗</span></button>
+
+      <article class="result" id="result" aria-live="polite" aria-hidden="true">
+        <div class="result-top">
+          <div><div class="result-label">Your market snapshot</div><h3 id="result-title"></h3><p id="result-intro"></p></div>
+          <div class="score-ring"><span id="score">0</span><small>/100</small></div>
+        </div>
+        <div class="result-grid">
+          <div class="potential-card"><span>Market potential</span><strong id="potential"></strong><div class="meter"><i id="meter"></i></div></div>
+          <div><span class="result-icon">↗</span><small>ENTRY STRATEGY</small><p id="strategy"></p></div>
+          <div><span class="result-icon">!</span><small>KEY CHALLENGE</small><p id="challenge"></p></div>
+          <div><span class="result-icon">◎</span><small>CULTURAL / BUSINESS TIP</small><p id="tip"></p></div>
+        </div>
+        <div class="recommendation"><span>EVELIN'S RECOMMENDATION</span><p id="recommendation"></p></div>
+      </article>
+    </section>
+
+    <section class="closing">
+      <div class="textile-band" aria-hidden="true"></div>
+      <div class="closing-content">
+        <span>PERU · DIVERSITY · OPPORTUNITY</span>
+        <h2>From Lima<br><em>to the World.</em></h2>
+        <p>Great products carry more than value.<br>They carry stories, culture and possibility.</p>
+        <a href="#home">Back to the top ↑</a>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>Built with AI through Vibe Coding</span><span>·</span><span>Evelin Rodríguez</span><span>·</span><span>2026</span></footer>
+</body>
+</html>
